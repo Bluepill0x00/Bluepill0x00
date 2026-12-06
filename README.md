@@ -8,7 +8,7 @@ Cybersecurity Analyst | Creative Writer
 Bluepill0x00:~$ cat log.txt
 > Focus : Web Security, Forensics, Linux Administration
 > Tools : Kali Linux, Fedora, Burp Suite, Wireshark, CyberChef, VirusTotal, Docker
-> Langs : Python, JavaScript, PHP, C/C++
+> Langs : Python, JavaScript, PHP, C
 
 Bluepill0x00:~$ forensics-tool --trace-graph
 +-------------------------------------------------------------------------+
