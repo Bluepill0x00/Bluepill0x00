@@ -10,27 +10,6 @@ Bluepill0x00:~$ cat log.txt
 > Tools : Kali Linux, Fedora, Burp Suite, Wireshark, CyberChef, VirusTotal, Docker
 > Langs : Python, JavaScript, PHP, C
 
-Bluepill0x00:~$ forensics-tool --trace-graph
-+-------------------------------------------------------------------------+
-|                         [ Sample_File.eml ]                             |
-|                                  |                                      |
-|            +---------------------+---------------------+                |
-|            |                                           |                |
-|            v                                           v                |
-|    [ Header_Data ]                              [ Email_Body ]          |
-|            |                                           |                |
-|            |====( CyberChef: Decode )====>             |                |
-|            v                                           v                |
-|  ( Domain Mismatch Check )                    ( URL Extraction )        |
-|            \                                           /                |
-|             +---------> [ VirusTotal Engine ] <-------+                 |
-|                                   |                                     |
-|                                   v                                     |
-|                        [ Threat / Phishing Score ]                      |
-|                                   |                                     |
-|                                   v                                     |
-|                         [ Forensic_Report.log ]                         |
-+-------------------------------------------------------------------------+
 [+] Status  : Header Analysis & URL Scan Complete
 [+] Verdict : SUSPICIOUS | Confidence: High | Artifact Logged
 
